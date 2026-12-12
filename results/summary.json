@@ -1,0 +1,303 @@
+{
+  "n_seeds": 10,
+  "e1": {
+    "n_src_train": 300,
+    "n_src_test": 150,
+    "n_tgt_pool": 500,
+    "n_tgt_test": 150,
+    "pct_mean": {
+      "src_train": 22.29,
+      "src_test": 22.45,
+      "tgt_pool": 22.45,
+      "tgt_test": 22.37
+    }
+  },
+  "e2_tests": [
+    {
+      "config": "HSV+LogReg+A250",
+      "base": "HSV+LogReg",
+      "delta": 0.27195,
+      "W": 0.0,
+      "p": 0.00195,
+      "p_holm": 0.01953
+    },
+    {
+      "config": "HSV+GBNivel+A250",
+      "base": "HSV+GBNivel",
+      "delta": 0.24065,
+      "W": 0.0,
+      "p": 0.00195,
+      "p_holm": 0.01953
+    },
+    {
+      "config": "KMeans+LogReg+A250",
+      "base": "KMeans+LogReg",
+      "delta": 0.02044,
+      "W": 22.0,
+      "p": 0.625,
+      "p_holm": 0.625
+    },
+    {
+      "config": "KMeans+GBNivel+A250",
+      "base": "KMeans+GBNivel",
+      "delta": 0.02443,
+      "W": 16.0,
+      "p": 0.27539,
+      "p_holm": 0.55078
+    },
+    {
+      "config": "QDA+Regla+A250",
+      "base": "QDA+Regla",
+      "delta": 0.63431,
+      "W": 0.0,
+      "p": 0.00195,
+      "p_holm": 0.01953
+    },
+    {
+      "config": "QDA+LogReg+A250",
+      "base": "QDA+LogReg",
+      "delta": 0.72238,
+      "W": 0.0,
+      "p": 0.00195,
+      "p_holm": 0.01953
+    },
+    {
+      "config": "QDA+GBNivel+A250",
+      "base": "QDA+GBNivel",
+      "delta": 0.74822,
+      "W": 0.0,
+      "p": 0.00195,
+      "p_holm": 0.01953
+    },
+    {
+      "config": "GBoost+Regla+A250",
+      "base": "GBoost+Regla",
+      "delta": 0.51441,
+      "W": 0.0,
+      "p": 0.00195,
+      "p_holm": 0.01953
+    },
+    {
+      "config": "GBoost+LogReg+A250",
+      "base": "GBoost+LogReg",
+      "delta": 0.64506,
+      "W": 0.0,
+      "p": 0.00195,
+      "p_holm": 0.01953
+    },
+    {
+      "config": "GBoost+GBNivel+A250",
+      "base": "GBoost+GBNivel",
+      "delta": 0.52133,
+      "W": 0.0,
+      "p": 0.00195,
+      "p_holm": 0.01953
+    }
+  ],
+  "e2_friedman": {
+    "chi2": 25.919999999999987,
+    "p": 9.912411633987451e-06,
+    "ranks": {
+      "HSV": 3.5,
+      "KMeans": 1.1,
+      "QDA": 3.5,
+      "GBoost": 1.9
+    },
+    "cd": 1.4832128415481485
+  },
+  "e3": {
+    "QDA": {
+      "n90": 50,
+      "drop_p": 0.001953125,
+      "k_src": 1.0,
+      "k0": 0.14505300935324744,
+      "kref": 0.7568999985801719,
+      "curve": {
+        "0": [
+          0.145,
+          0.193
+        ],
+        "50": [
+          0.77,
+          1.02
+        ],
+        "100": [
+          0.779,
+          1.031
+        ],
+        "250": [
+          0.779,
+          1.032
+        ],
+        "500": [
+          0.779,
+          1.031
+        ],
+        "ref": [
+          0.757,
+          1.0
+        ]
+      }
+    },
+    "GBoost": {
+      "n90": 50,
+      "drop_p": 0.001953125,
+      "k_src": 1.0,
+      "k0": 0.39766223000463485,
+      "kref": 0.9072330044158882,
+      "curve": {
+        "0": [
+          0.398,
+          0.439
+        ],
+        "50": [
+          0.911,
+          1.004
+        ],
+        "100": [
+          0.911,
+          1.005
+        ],
+        "250": [
+          0.912,
+          1.005
+        ],
+        "500": [
+          0.91,
+          1.003
+        ],
+        "ref": [
+          0.907,
+          1.0
+        ]
+      }
+    }
+  },
+  "e4_pareto": [
+    "HSV+Regla",
+    "HSV+LogReg",
+    "HSV+LogReg+A250",
+    "HSV+GBNivel",
+    "KMeans+Regla",
+    "KMeans+LogReg",
+    "KMeans+LogReg+A250",
+    "QDA+Regla+A250",
+    "QDA+LogReg+A250",
+    "QDA+GBNivel+A250",
+    "GBoost+Regla+A250",
+    "GBoost+LogReg+A250",
+    "GBoost+GBNivel+A250"
+  ],
+  "e4": {
+    "S1 · rendimiento": {
+      "weights": {
+        "κw fuente": 0.096,
+        "κw objetivo": 0.399,
+        "F1 macro objetivo": 0.245,
+        "Caída entre dominios": 0.156,
+        "Latencia (ms)": 0.063,
+        "Tamaño (KB)": 0.041
+      },
+      "lambda_max": 6.112193515948919,
+      "CI": 0.022438703189783738,
+      "CR": 0.018095728378857853,
+      "W": 0.9046871495851088,
+      "selected": "QDA+LogReg+A250",
+      "first_in": 7,
+      "n_methods": 7,
+      "cri_selected": 1.0,
+      "stability_top": 1.0,
+      "stability_rho": 0.999601374382022
+    },
+    "S2 · robustez": {
+      "weights": {
+        "κw fuente": 0.056,
+        "κw objetivo": 0.187,
+        "F1 macro objetivo": 0.103,
+        "Caída entre dominios": 0.349,
+        "Latencia (ms)": 0.212,
+        "Tamaño (KB)": 0.093
+      },
+      "lambda_max": 6.046392037962741,
+      "CI": 0.009278407592548277,
+      "CR": 0.007482586768184094,
+      "W": 0.8412200044853106,
+      "selected": "QDA+LogReg+A250",
+      "first_in": 7,
+      "n_methods": 7,
+      "cri_selected": 1.0,
+      "stability_top": 1.0,
+      "stability_rho": 0.9943450660693982
+    }
+  },
+  "S1": "QDA+LogReg+A250",
+  "S2": "QDA+LogReg+A250",
+  "single_metric": "GBoost+LogReg+A250",
+  "e5": {
+    "GBoost+LogReg+A250": {
+      "kappa": "0.926 ± 0.024",
+      "f1": "0.790 ± 0.033",
+      "kappa_cat": "0.926 ± 0.024",
+      "f3": "0.629 ± 0.032",
+      "lat": "42.126 ± 4.344",
+      "kappa_pooled": 0.925531914893617,
+      "ci": [
+        0.912943417325737,
+        0.9373106395983345
+      ],
+      "kappa_mean": 0.92556127034
+    },
+    "HSV+Regla": {
+      "kappa": "0.152 ± 0.048",
+      "f1": "0.204 ± 0.020",
+      "kappa_cat": "0.152 ± 0.048",
+      "f3": "0.141 ± 0.026",
+      "lat": "0.471 ± 0.015",
+      "kappa_pooled": 0.15116076104032117,
+      "ci": [
+        0.11958833323686854,
+        0.18099538526367276
+      ],
+      "kappa_mean": 0.1519230138
+    },
+    "QDA+LogReg+A250": {
+      "kappa": "0.906 ± 0.019",
+      "f1": "0.765 ± 0.026",
+      "kappa_cat": "0.906 ± 0.019",
+      "f3": "0.451 ± 0.019",
+      "lat": "2.496 ± 0.174",
+      "kappa_pooled": 0.9058559336673001,
+      "ci": [
+        0.8916260692655205,
+        0.9192910025661588
+      ],
+      "kappa_mean": 0.9055888403700001
+    }
+  },
+  "e5_tests": [
+    {
+      "a": "QDA+LogReg+A250",
+      "b": "HSV+Regla",
+      "delta": 0.75366582657,
+      "W": 0.0,
+      "p": 0.001953125,
+      "p_holm": 0.005859375
+    },
+    {
+      "a": "GBoost+LogReg+A250",
+      "b": "HSV+Regla",
+      "delta": 0.77363825654,
+      "W": 0.0,
+      "p": 0.001953125,
+      "p_holm": 0.005859375
+    },
+    {
+      "a": "GBoost+LogReg+A250",
+      "b": "QDA+LogReg+A250",
+      "delta": 0.019972429970000004,
+      "W": 9.0,
+      "p": 0.064453125,
+      "p_holm": 0.064453125
+    }
+  ]
+}

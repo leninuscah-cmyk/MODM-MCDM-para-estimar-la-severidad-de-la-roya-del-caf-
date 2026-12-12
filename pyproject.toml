@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cafemmf"
+version = "1.0.0"
+description = "Framework multimodal F1–F4 para el diagnóstico de severidad de la roya del café con selección de configuraciones MODM-MCDM"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+dependencies = ["numpy>=1.26", "scipy>=1.11", "scikit-learn>=1.4", "opencv-python-headless>=4.9",
+                "pandas>=2.1", "matplotlib>=3.8", "flask>=3.0"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+cafemmf = "cafemmf.cli:main"
+
+[tool.setuptools]
+packages = ["cafemmf", "cafemmf.mcdm"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
